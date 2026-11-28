@@ -1,49 +1,4 @@
 {
-  "https://jobright.ai/jobs/info/6abb8d66f7c0be4619eb1423": {
-    "status": "Unknown",
-    "checkedAtIso": "2026-09-29T12:24:00.224Z"
-  },
-  "https://jobright.ai/jobs/info/6abb58dabe5f1e932511b80f": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-09-29T12:24:00.227Z"
-  },
-  "https://jobright.ai/jobs/info/6abb357c7220f52e62aeadd2": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-09-29T12:24:00.364Z"
-  },
-  "https://jobright.ai/jobs/info/6abb38063db4ca81fc7c729d": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-09-29T12:24:00.386Z"
-  },
-  "https://jobright.ai/jobs/info/6abb5e797220f52e62aec607": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-09-29T12:24:00.482Z"
-  },
-  "https://jobright.ai/jobs/info/6abb3202d2914e9273eefe85": {
-    "status": "Unknown",
-    "checkedAtIso": "2026-09-29T12:24:00.585Z"
-  },
-  "https://jobright.ai/jobs/info/6abb7a01de8f79e12427532d": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-09-29T12:24:00.586Z"
-  },
-  "https://jobright.ai/jobs/info/6abb481d1acb8fc6f09c4849": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-09-29T12:24:00.821Z"
-  },
-  "https://jobright.ai/jobs/info/6abb94edf7c0be4619eb1529": {
-    "status": "Unknown",
-    "checkedAtIso": "2026-09-29T12:24:10.110Z"
-  },
   "https://jobright.ai/jobs/info/6abc0f7db23c6fb2b81a4de0": {
     "status": "No",
     "note": "No H1B",
@@ -25640,5 +25595,77 @@
     "note": "H1B Sponsor Likely",
     "isClosed": false,
     "checkedAtIso": "2026-11-28T06:56:45.375Z"
+  },
+  "https://jobright.ai/jobs/info/6aada54d0ebc8fb2313eac60": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.558Z"
+  },
+  "https://jobright.ai/jobs/info/6b030ab1f8aac3fb5bbe3b75": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.593Z"
+  },
+  "https://jobright.ai/jobs/info/6b0ab36462c6023db302483b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.600Z"
+  },
+  "https://jobright.ai/jobs/info/6b0ab1c4aaf0c31c7c971fe2": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.642Z"
+  },
+  "https://jobright.ai/jobs/info/6b00a40e3a9a0230ab0292b1": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.650Z"
+  },
+  "https://jobright.ai/jobs/info/6af904f048f3528e5a72e9f4": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.660Z"
+  },
+  "https://jobright.ai/jobs/info/6af8202d35427cce9bb2b90c": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.687Z"
+  },
+  "https://jobright.ai/jobs/info/6afbcfdf8074edef8dd607b8": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.698Z"
+  },
+  "https://jobright.ai/jobs/info/6af8202186a9b19681af7a1b": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.726Z"
+  },
+  "https://jobright.ai/jobs/info/6af820204ddfc50167b95b6d": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.750Z"
+  },
+  "https://jobright.ai/jobs/info/6b0ad21e2baa9fb07ea4a555": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": true,
+    "checkedAtIso": "2026-11-28T19:42:24.759Z"
+  },
+  "https://jobright.ai/jobs/info/6b0aba7a5f0c27a3a3ceedc2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-11-28T19:42:24.761Z"
+  },
+  "https://jobright.ai/jobs/info/6aada611de327d3e210d3b41": {
+    "status": "Unknown",
+    "checkedAtIso": "2026-11-28T19:42:44.341Z"
   }
 }
