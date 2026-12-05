@@ -1,55 +1,4 @@
 {
-  "https://jobright.ai/jobs/info/6ac4a590064da25272e1354e": {
-    "status": "Unknown",
-    "isClosed": true,
-    "checkedAtIso": "2026-10-06T13:00:17.951Z"
-  },
-  "https://jobright.ai/jobs/info/6aba2422eeb00e733cc02835": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:17.960Z"
-  },
-  "https://jobright.ai/jobs/info/6ac497c1064da25272e13284": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.053Z"
-  },
-  "https://jobright.ai/jobs/info/6ac49051d9621c5b283a192c": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.075Z"
-  },
-  "https://jobright.ai/jobs/info/6ac46e718ff3fb9b3bc8599f": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.112Z"
-  },
-  "https://jobright.ai/jobs/info/6ac48f99372c01f6cd735ec9": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.114Z"
-  },
-  "https://jobright.ai/jobs/info/6ac47c3a4ac55253f5d72b7a": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.139Z"
-  },
-  "https://jobright.ai/jobs/info/6ac477a78ff3fb9b3bc85cad": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.310Z"
-  },
-  "https://jobright.ai/jobs/info/6ac4743a372c01f6cd735b52": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-06T13:00:18.542Z"
-  },
   "https://jobright.ai/jobs/info/6ac50c26372c01f6cd737306": {
     "status": "Unknown",
     "checkedAtIso": "2026-10-06T22:29:15.564Z"
@@ -26555,5 +26504,87 @@
     "status": "Unknown",
     "isClosed": false,
     "checkedAtIso": "2026-12-05T06:45:05.933Z"
+  },
+  "https://jobright.ai/jobs/info/6b13dff005340fd786c51c2d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:20.904Z"
+  },
+  "https://jobright.ai/jobs/info/6b0fb438a4a88ed18814e11e": {
+    "status": "Unknown",
+    "checkedAtIso": "2026-12-05T20:03:20.976Z"
+  },
+  "https://jobright.ai/jobs/info/6b13ea2319a2251d9057ed9b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:20.992Z"
+  },
+  "https://jobright.ai/jobs/info/6b13b53f19a2251d9057e3d6": {
+    "status": "Unknown",
+    "checkedAtIso": "2026-12-05T20:03:20.994Z"
+  },
+  "https://jobright.ai/jobs/info/6b13ffae05340fd786c520e0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.065Z"
+  },
+  "https://jobright.ai/jobs/info/6b142bf0b9c61e97cf3d22e0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.164Z"
+  },
+  "https://jobright.ai/jobs/info/6aa16840ef23570cae243ab8": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.286Z"
+  },
+  "https://jobright.ai/jobs/info/6ab43865ef911c35dffa3fa0": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.291Z"
+  },
+  "https://jobright.ai/jobs/info/6b13cb4905340fd786c515be": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.302Z"
+  },
+  "https://jobright.ai/jobs/info/6b13f41b05340fd786c51efd": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.316Z"
+  },
+  "https://jobright.ai/jobs/info/6b12bae8cb4e76ecee640e0e": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.327Z"
+  },
+  "https://jobright.ai/jobs/info/6b13be07b9c61e97cf3d0f18": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.443Z"
+  },
+  "https://jobright.ai/jobs/info/6b13d20b05340fd786c51680": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.456Z"
+  },
+  "https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.476Z"
+  },
+  "https://jobright.ai/jobs/info/6abfc83c8ff3fb9b3bc78c23": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-05T20:03:21.515Z"
   }
 }
