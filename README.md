@@ -10,15 +10,15 @@ We aggregate from multiple sources to avoid single-site coverage gaps:
 - Official ATS job boards (Greenhouse / Lever / Ashby) discovered from public seed lists
 - SpeedyApply lists (supplemental; filtered for BA/DA)
 
-Last updated: **2026-12-08 17:52 (UTC)**
+Last updated: **2026-12-09 03:26 (UTC)**
 
 ## Quick Links
 
 ### Full-Time (New Grad / Entry Level)
-- [NEW_GRAD_USA.md](/NEW_GRAD_USA.md) — **532** roles
+- [NEW_GRAD_USA.md](/NEW_GRAD_USA.md) — **573** roles
 
 ### Internships
-- [INTERN_USA.md](/INTERN_USA.md) — **164** roles
+- [INTERN_USA.md](/INTERN_USA.md) — **177** roles
 
 ## Update Schedule
 
