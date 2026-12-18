@@ -27263,5 +27263,66 @@
     "status": "Unknown",
     "isClosed": false,
     "checkedAtIso": "2026-12-18T04:34:33.643Z"
+  },
+  "https://jobright.ai/jobs/info/6b24ca33dd3113ef3f1a897d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.030Z"
+  },
+  "https://jobright.ai/jobs/info/6b24d66def63d04a8aec89e2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.040Z"
+  },
+  "https://jobright.ai/jobs/info/6b24b847223dfd79e6a2c1e1": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.072Z"
+  },
+  "https://jobright.ai/jobs/info/6b23739c31da4e117d4befc1": {
+    "status": "Unknown",
+    "isClosed": true,
+    "checkedAtIso": "2026-12-18T12:13:35.075Z"
+  },
+  "https://jobright.ai/jobs/info/6b24be4c79cb96bfd8bf47e9": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.096Z"
+  },
+  "https://jobright.ai/jobs/info/6b249ecde9b6ffdcf7686b2c": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.172Z"
+  },
+  "https://jobright.ai/jobs/info/6b24bdb979cb96bfd8bf47c2": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.181Z"
+  },
+  "https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.209Z"
+  },
+  "https://jobright.ai/jobs/info/6b2494b7155d4348d2e2fc14": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.212Z"
+  },
+  "https://jobright.ai/jobs/info/6b2495ae426e3652083278c3": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.218Z"
+  },
+  "https://jobright.ai/jobs/info/6b24d347c828c070f4aa1362": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-18T12:13:35.240Z"
   }
 }
