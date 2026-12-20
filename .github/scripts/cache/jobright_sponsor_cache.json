@@ -26462,5 +26462,25 @@
     "note": "H1B Sponsor Likely",
     "isClosed": false,
     "checkedAtIso": "2026-12-20T17:00:17.977Z"
+  },
+  "https://jobright.ai/jobs/info/6b2447d0426e365208325643": {
+    "status": "Unknown",
+    "checkedAtIso": "2026-12-20T21:15:16.509Z"
+  },
+  "https://jobright.ai/jobs/info/6b282e508c05d77f4126d43b": {
+    "status": "Unknown",
+    "checkedAtIso": "2026-12-20T21:15:16.581Z"
+  },
+  "https://jobright.ai/jobs/info/6b2828fa6b78cb638370d626": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": true,
+    "checkedAtIso": "2026-12-20T21:15:16.643Z"
+  },
+  "https://jobright.ai/jobs/info/6b27e51b095adb918528c98b": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-20T21:15:16.800Z"
   }
 }
