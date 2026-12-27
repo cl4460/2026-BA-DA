@@ -25412,5 +25412,17 @@
     "status": "Unknown",
     "isClosed": false,
     "checkedAtIso": "2026-12-27T12:51:20.308Z"
+  },
+  "https://jobright.ai/jobs/info/6adb70f60a4cc7090f972d11": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-27T21:58:27.167Z"
+  },
+  "https://jobright.ai/jobs/info/6b3152c34eb7c84abddaba29": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-27T21:58:27.175Z"
   }
 }
