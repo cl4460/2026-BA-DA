@@ -1,22 +1,4 @@
 {
-  "https://jobright.ai/jobs/info/6ae5b8acd45dc30fb7d3774a": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-31T11:53:33.064Z"
-  },
-  "https://jobright.ai/jobs/info/6ae58a67fb2cd420ace5ebb9": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-31T11:53:33.066Z"
-  },
-  "https://jobright.ai/jobs/info/6ae5b812c3139b475b5bb1e5": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-10-31T11:53:33.076Z"
-  },
   "https://jobright.ai/jobs/info/6ae5fcfdc3139b475b5bbb40": {
     "status": "Likely",
     "note": "H1B Sponsor Likely",
@@ -25465,5 +25447,45 @@
     "note": "H1B Sponsor Likely",
     "isClosed": false,
     "checkedAtIso": "2026-12-30T05:32:20.920Z"
+  },
+  "https://jobright.ai/jobs/info/6b34c095266ae79a6dd84685": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:32.895Z"
+  },
+  "https://jobright.ai/jobs/info/6b32f13676ff64cd1eb52bfb": {
+    "status": "Unknown",
+    "checkedAtIso": "2026-12-30T13:51:32.897Z"
+  },
+  "https://jobright.ai/jobs/info/6b34a336266ae79a6dd843da": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:33.035Z"
+  },
+  "https://jobright.ai/jobs/info/6b34a0107705faf5cbe8ebb5": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:33.131Z"
+  },
+  "https://jobright.ai/jobs/info/6b34a32b15592f2f616f6bf6": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:33.206Z"
+  },
+  "https://jobright.ai/jobs/info/6b34a32dcf95b79b8de66fe3": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:33.208Z"
+  },
+  "https://jobright.ai/jobs/info/6b34a3367705faf5cbe8ecd8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:33.365Z"
+  },
+  "https://jobright.ai/jobs/info/6b34bda0cf95b79b8de67213": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2026-12-30T13:51:33.470Z"
   }
 }
