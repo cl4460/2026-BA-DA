@@ -1,130 +1,4 @@
 {
-  "https://jobright.ai/jobs/info/6ae7238deab1f96730984f77": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.616Z"
-  },
-  "https://jobright.ai/jobs/info/6ae88ccc03f4a1104b2542c2": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": true,
-    "checkedAtIso": "2026-11-02T15:06:04.634Z"
-  },
-  "https://jobright.ai/jobs/info/6ae72377d45dc30fb7d3a653": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.649Z"
-  },
-  "https://jobright.ai/jobs/info/6ae723a8d45dc30fb7d3a701": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.659Z"
-  },
-  "https://jobright.ai/jobs/info/6ae72375eab1f96730984f2e": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.713Z"
-  },
-  "https://jobright.ai/jobs/info/6ae72375d7424a2a828f0dc9": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.716Z"
-  },
-  "https://jobright.ai/jobs/info/6ae72393d7424a2a828f0e0c": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.758Z"
-  },
-  "https://jobright.ai/jobs/info/6ae83f6c77c09cb3bd4ba89f": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.793Z"
-  },
-  "https://jobright.ai/jobs/info/6ae81adb03f4a1104b2522e0": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.803Z"
-  },
-  "https://jobright.ai/jobs/info/6ae869b0fb2cd420ace6612b": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.807Z"
-  },
-  "https://jobright.ai/jobs/info/6ae88527a2a252e21942719a": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.845Z"
-  },
-  "https://jobright.ai/jobs/info/6ae877e8fb2cd420ace66470": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.883Z"
-  },
-  "https://jobright.ai/jobs/info/6ae8850803f4a1104b254041": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": true,
-    "checkedAtIso": "2026-11-02T15:06:04.890Z"
-  },
-  "https://jobright.ai/jobs/info/6ae860836c51033758f3fea3": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.904Z"
-  },
-  "https://jobright.ai/jobs/info/6ae84ec703f4a1104b2531e8": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.925Z"
-  },
-  "https://jobright.ai/jobs/info/6ae8447877c09cb3bd4baa2c": {
-    "status": "Likely",
-    "note": "H1B Sponsor Likely",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.941Z"
-  },
-  "https://jobright.ai/jobs/info/6ae81956bad9293a40a44065": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.949Z"
-  },
-  "https://jobright.ai/jobs/info/6ac3843dd9621c5b2839cc78": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.956Z"
-  },
-  "https://jobright.ai/jobs/info/6ae8489b77c09cb3bd4bab06": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.961Z"
-  },
-  "https://jobright.ai/jobs/info/6ae8489603f4a1104b253040": {
-    "status": "Unknown",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:04.999Z"
-  },
-  "https://jobright.ai/jobs/info/6ae889826c51033758f40855": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:05.006Z"
-  },
-  "https://jobright.ai/jobs/info/6ae886dca2a252e2194271f9": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": true,
-    "checkedAtIso": "2026-11-02T15:06:05.058Z"
-  },
-  "https://jobright.ai/jobs/info/6ae8608afb2cd420ace65f15": {
-    "status": "No",
-    "note": "No H1B",
-    "isClosed": false,
-    "checkedAtIso": "2026-11-02T15:06:05.249Z"
-  },
   "https://jobright.ai/jobs/info/6a9b1552d5ff1f3f1c39d939": {
     "status": "Unknown",
     "isClosed": false,
@@ -26063,5 +25937,946 @@
     "status": "Unknown",
     "isClosed": false,
     "checkedAtIso": "2027-01-01T14:42:33.682Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b9292b2a00ec06fcff6b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.629Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8f058d1f68124155f7f": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.639Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b91d2b2a00ec06fcff66": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.641Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ed6887318a209d3956": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.643Z"
+  },
+  "https://jobright.ai/jobs/info/6b3814a14d43cd23618d2a48": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.646Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ed58d1f68124155f72": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.664Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ec4d43cd23618d1780": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.773Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ebdc2f7ffbf87db445": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.788Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8eb2b2a00ec06fcfef9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.791Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e92b2a00ec06fcfef0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.794Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ea2b2a00ec06fcfef6": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.797Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e92b2a00ec06fcfef1": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.839Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e84d43cd23618d1776": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.877Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e64d43cd23618d176f": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.895Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e64d43cd23618d1771": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.897Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e72b2a00ec06fcfeec": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.911Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e62b2a00ec06fcfee9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.914Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e52b2a00ec06fcfee6": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.954Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e42b2a00ec06fcfee5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:01.979Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e26887318a209d391e": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.024Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e358d1f68124155f57": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.039Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e358d1f68124155f58": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.076Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e16887318a209d3916": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.079Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e02b2a00ec06fcfee0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.124Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e22b2a00ec06fcfee2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.126Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8de58d1f68124155f50": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.144Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8dd6887318a209d390c": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.181Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8dd4d43cd23618d175b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.197Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8dcd5e448a481ebb156": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.198Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8db6887318a209d3901": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.199Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8db6887318a209d3905": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.237Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8da6887318a209d38fb": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.271Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8db2b2a00ec06fcfedd": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.271Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8db58d1f68124155f49": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.271Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8dd58d1f68124155f4e": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.286Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8da6887318a209d38fc": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.309Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d9d5e448a481ebb149": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.344Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8dad5e448a481ebb14d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.344Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d96887318a209d38fa": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.345Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d9d5e448a481ebb146": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.359Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d9dc2f7ffbf87db422": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.382Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d84d43cd23618d1747": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.417Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d858d1f68124155f43": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.418Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d76887318a209d38f7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.418Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d658d1f68124155f36": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.431Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d66887318a209d38f5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.455Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d5d5e448a481ebb137": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.490Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d64d43cd23618d1740": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.491Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d52b2a00ec06fcfed9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.492Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d44d43cd23618d173a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.504Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d34d43cd23618d1739": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.528Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d258d1f68124155f2c": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.564Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d258d1f68124155f2a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.564Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d24d43cd23618d1738": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.564Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d258d1f68124155f2d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.577Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d158d1f68124155f27": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.601Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d0d5e448a481ebb12d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.637Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d14d43cd23618d1734": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.637Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d058d1f68124155f1c": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.638Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d0dc2f7ffbf87db41b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.649Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d058d1f68124155f21": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.674Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d04d43cd23618d1731": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.710Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d0d5e448a481ebb12a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.711Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d0dc2f7ffbf87db41a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.711Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d04d43cd23618d1730": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.722Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d0d5e448a481ebb12e": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.749Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cfd5e448a481ebb127": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.783Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cfd5e448a481ebb125": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.784Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ce58d1f68124155f17": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.794Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cdd5e448a481ebb11b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.822Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cc58d1f68124155f0c": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.855Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cc4d43cd23618d171d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.856Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cf4d43cd23618d1729": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.863Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cc58d1f68124155f10": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.866Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cc58d1f68124155f0a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.894Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ccd5e448a481ebb117": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.928Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cb4d43cd23618d1717": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.928Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cb4d43cd23618d1719": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.935Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cb58d1f68124155f04": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.938Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cb4d43cd23618d1714": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:02.966Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8cad5e448a481ebb10b": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.000Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ca58d1f68124155efa": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.001Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ca58d1f68124155efc": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.007Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ca4d43cd23618d1710": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.010Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c9d5e448a481ebb106": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.039Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c9d5e448a481ebb109": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.073Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c9d5e448a481ebb105": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.073Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c82b2a00ec06fcfebe": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.080Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c8d5e448a481ebb100": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.082Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c86887318a209d38e0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.111Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c74d43cd23618d1709": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.146Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c74d43cd23618d170a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.146Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c7d5e448a481ebb0fe": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.152Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c76887318a209d38da": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.157Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c6dc2f7ffbf87db402": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.184Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c66887318a209d38d8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.219Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c6d5e448a481ebb0ef": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.219Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c6dc2f7ffbf87db404": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.224Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c658d1f68124155eed": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.228Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c62b2a00ec06fcfeb9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.257Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c6dc2f7ffbf87db403": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.292Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c66887318a209d38d7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.292Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c6dc2f7ffbf87db401": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.297Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c558d1f68124155eeb": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.300Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c54d43cd23618d1704": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.332Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c54d43cd23618d1705": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.364Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c54d43cd23618d1706": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.365Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c5d5e448a481ebb0ee": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.369Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c558d1f68124155eea": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.373Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c4d5e448a481ebb0e7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.407Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c4d5e448a481ebb0e9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.437Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c4d5e448a481ebb0e8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.437Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c3dc2f7ffbf87db3ff": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.442Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c32b2a00ec06fcfeb5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.444Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c3d5e448a481ebb0e4": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.481Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c36887318a209d38d2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.509Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c36887318a209d38d5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.510Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c3d5e448a481ebb0e1": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.516Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c36887318a209d38d3": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.517Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c2d5e448a481ebb0df": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.553Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c16887318a209d38d0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.584Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c2d5e448a481ebb0de": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.584Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8c06887318a209d38ce": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.587Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8be2b2a00ec06fcfeb0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.588Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8be4d43cd23618d16fb": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.625Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bc2b2a00ec06fcfeae": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.656Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bc2b2a00ec06fcfead": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.657Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bb4d43cd23618d16f5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.659Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bb4d43cd23618d16f6": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.659Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bb2b2a00ec06fcfeab": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.697Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bad5e448a481ebb0c8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.728Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8bad5e448a481ebb0c5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.729Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b9d5e448a481ebb0c0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.731Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b9d5e448a481ebb0c2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.731Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b8d5e448a481ebb0be": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.769Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b7d5e448a481ebb0bd": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.801Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b858d1f68124155ecb": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.801Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b658d1f68124155ec7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.802Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b5dc2f7ffbf87db3f7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.803Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b558d1f68124155ec5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.841Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b46887318a209d38c7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.874Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b56887318a209d38c8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.874Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b358d1f68124155ebf": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.875Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b458d1f68124155ec4": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.875Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b3d5e448a481ebb0b3": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.913Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b34d43cd23618d16ee": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.947Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b34d43cd23618d16ed": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.947Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8b2dc2f7ffbf87db3f6": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.948Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8af58d1f68124155eb9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.948Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8af58d1f68124155eb8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:03.988Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8aedc2f7ffbf87db3f4": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.019Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8afd5e448a481ebb0ae": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.020Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ae58d1f68124155eb7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.023Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8add5e448a481ebb0aa": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.026Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ad2b2a00ec06fcfea5": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.062Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ad2b2a00ec06fcfea4": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.092Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ac2b2a00ec06fcfea2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.095Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8abd5e448a481ebb0a9": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.096Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8ab6887318a209d38c2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.096Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8abd5e448a481ebb0a6": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.133Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8abd5e448a481ebb0a8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.166Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8aa2b2a00ec06fcfea1": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.167Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8aa58d1f68124155eb2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.168Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8abd5e448a481ebb0a7": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.171Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8aa58d1f68124155eb1": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.209Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a858d1f68124155eae": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.240Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a9dc2f7ffbf87db3f0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.240Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a9dc2f7ffbf87db3ee": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.241Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a8d5e448a481ebb0a2": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.245Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a7dc2f7ffbf87db3ed": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.280Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a658d1f68124155ead": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.313Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a458d1f68124155eac": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.314Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a5d5e448a481ebb0a0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.314Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a1d5e448a481ebb09f": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.320Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a02b2a00ec06fcfe9a": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.354Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8a04d43cd23618d16e8": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.386Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b89c2b2a00ec06fcfe99": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.387Z"
+  },
+  "https://jobright.ai/jobs/info/6b2af0ed2c400b47be4a4732": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.387Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8e6d5e448a481ebb16d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.392Z"
+  },
+  "https://jobright.ai/jobs/info/6b37ebbb2b2a00ec06fd0caf": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.425Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8d06887318a209d38f0": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.459Z"
+  },
+  "https://jobright.ai/jobs/info/6ae1ec94829a3bada15ff401": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.460Z"
+  },
+  "https://jobright.ai/jobs/info/6b1b0e5ce958dcd034886fff": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.460Z"
+  },
+  "https://jobright.ai/jobs/info/6b1b0e61c431073053253fe4": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.464Z"
+  },
+  "https://jobright.ai/jobs/info/6ae22b816679108488c48725": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.497Z"
+  },
+  "https://jobright.ai/jobs/info/6ac3843dd9621c5b2839cc78": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T23:23:04.532Z"
+  },
+  "https://jobright.ai/jobs/info/6b37b8df58d1f68124155f51": {
+    "status": "Unknown",
+    "checkedAtIso": "2027-01-01T23:23:22.026Z"
   }
 }
