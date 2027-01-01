@@ -26001,5 +26001,67 @@
     "note": "H1B Sponsor Likely",
     "isClosed": false,
     "checkedAtIso": "2027-01-01T05:54:42.644Z"
+  },
+  "https://jobright.ai/jobs/info/6ae2755a6679108488c4ba08": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.458Z"
+  },
+  "https://jobright.ai/jobs/info/6b374cd42b2a00ec06fcef29": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.463Z"
+  },
+  "https://jobright.ai/jobs/info/6ae35829c3139b475b5ac31c": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.470Z"
+  },
+  "https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.474Z"
+  },
+  "https://jobright.ai/jobs/info/6b3758f2d5e448a481eba249": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.494Z"
+  },
+  "https://jobright.ai/jobs/info/6b3741394d43cd23618d067d": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.571Z"
+  },
+  "https://jobright.ai/jobs/info/6b3755f6dc2f7ffbf87da622": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.574Z"
+  },
+  "https://jobright.ai/jobs/info/6b11d49bceef8eadd2d7039f": {
+    "status": "Likely",
+    "note": "H1B Sponsor Likely",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.576Z"
+  },
+  "https://jobright.ai/jobs/info/6b374132dc2f7ffbf87da3af": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.588Z"
+  },
+  "https://jobright.ai/jobs/info/6b3758ec4d43cd23618d0910": {
+    "status": "No",
+    "note": "No H1B",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.607Z"
+  },
+  "https://jobright.ai/jobs/info/6b375483d5e448a481eba1f1": {
+    "status": "Unknown",
+    "isClosed": false,
+    "checkedAtIso": "2027-01-01T14:42:33.682Z"
   }
 }
